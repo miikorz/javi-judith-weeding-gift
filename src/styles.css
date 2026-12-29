@@ -52,10 +52,9 @@ figure, h1, h2, h3, p { margin: 0; }
   font: 500 21px/.9 var(--display); letter-spacing: -.08em;
 }
 .brand-seal span { font-size: 15px; padding: 0 2px; }
-.brand-name, .chapter-count, .eyebrow, .hero-bottom, .dog-number, .card-kicker {
+.chapter-count, .eyebrow, .hero-bottom, .dog-number, .card-kicker {
   font: 600 10px/1.3 var(--body); text-transform: uppercase; letter-spacing: .19em;
 }
-.brand-name { letter-spacing: .17em; }
 .header-right { gap: 19px; }
 .chapter-count { font-variant-numeric: tabular-nums; letter-spacing: .12em; white-space: nowrap; }
 .count-divider { opacity: .55; padding: 0 2px; }
@@ -313,7 +312,6 @@ figure, h1, h2, h3, p { margin: 0; }
   html { scroll-padding-top: 62px; }
   .site-header { height: 62px; }
   .brand-seal { width: 36px; height: 36px; font-size: 18px; }
-  .brand-name { font-size: 9px; }
   .chapter-nav { display: none; }
   .hero { display: flex; align-items: flex-end; min-height: 100svh; }
   .hero-media { bottom: 29%; }
