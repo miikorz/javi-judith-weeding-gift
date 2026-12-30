@@ -1,0 +1,304 @@
+/* ==========================================================================
+   Chapters 05–06 · Bailey y Lo que viene
+   ========================================================================== */
+
+/* ---------- 05 · Bailey ---------- */
+
+.bailey {
+  background-color: #f3ede1;
+  background-image: var(--grain);
+  color: var(--wine);
+}
+
+.bailey-grid {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+  align-items: center;
+  gap: clamp(2.5rem, 5.5vw, 6rem);
+}
+
+.bailey-copy {
+  position: relative;
+  z-index: 2;
+  max-width: 34rem;
+}
+
+.bailey-title {
+  color: var(--night);
+}
+
+.bailey-title::after {
+  content: '.';
+  color: var(--tomato);
+}
+
+.bailey-lead {
+  color: var(--night);
+}
+
+.bailey .chapter-bar-num {
+  color: var(--tomato-ink);
+}
+
+.bailey .prose {
+  color: rgb(69 18 36 / 86%);
+}
+
+.bailey-gallery {
+  position: relative;
+  z-index: 1;
+  padding: 1.5rem 1.5rem 1.5rem 0;
+}
+
+.bailey-blob {
+  position: absolute;
+  top: 5%;
+  right: -6%;
+  z-index: 0;
+  width: 78%;
+  aspect-ratio: 1;
+  border-radius: 46% 54% 62% 38% / 48% 38% 62% 52%;
+  background: var(--night);
+}
+
+.bailey-ripple {
+  position: absolute;
+  bottom: 6%;
+  left: -2%;
+  z-index: 0;
+  width: 72%;
+  color: rgb(18 36 70 / 25%);
+  pointer-events: none;
+}
+
+.bailey-ripple svg {
+  width: 100%;
+  height: auto;
+}
+
+.bailey-photo-main {
+  z-index: 2;
+  width: 64%;
+  transform: rotate(-2.2deg);
+}
+
+.bailey-photo-main .cut-frame {
+  aspect-ratio: 4 / 5;
+  border: 8px solid var(--paper-soft);
+  box-shadow: 0 22px 44px rgb(18 36 70 / 25%);
+}
+
+.bailey-photo-main img {
+  object-position: 50% 35%;
+}
+
+.bailey-photo-small {
+  position: absolute;
+  right: 0;
+  bottom: 0.4rem;
+  z-index: 3;
+  width: 56%;
+  transform: rotate(2.6deg);
+}
+
+.bailey-photo-small .cut-frame {
+  aspect-ratio: 5 / 4;
+  border: 7px solid var(--tomato);
+  box-shadow: 0 20px 40px rgb(18 36 70 / 25%);
+}
+
+.bailey-photo-small img {
+  object-position: 58% 45%;
+}
+
+.bailey-ghost {
+  right: -4%;
+  bottom: -3%;
+  color: rgb(18 36 70 / 9%);
+  -webkit-text-stroke: 0;
+}
+
+/* ---------- 06 · Lo que viene ---------- */
+
+.future {
+  justify-content: space-between;
+  padding-top: clamp(4.2rem, 6vw, 5.6rem);
+  padding-bottom: 0;
+  background-color: var(--paper);
+  background-image: var(--grain);
+  color: var(--wine);
+}
+
+.future-grid {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  flex: 1;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.02fr);
+  align-items: center;
+  gap: clamp(2.5rem, 6vw, 6.5rem);
+  padding-top: 0;
+  padding-bottom: clamp(2.2rem, 4.2vw, 3.4rem);
+}
+
+.future-copy {
+  position: relative;
+  z-index: 2;
+  max-width: 35rem;
+}
+
+.future-title {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  color: var(--wine);
+  font-size: clamp(4.6rem, 9.2vw, 9rem);
+  font-weight: 550;
+  line-height: 0.84;
+}
+
+.future-title-italic {
+  margin-left: 0.42em;
+  color: var(--tomato);
+  font-style: italic;
+  font-weight: 430;
+}
+
+.future-lead {
+  color: var(--wine);
+}
+
+.future .chapter-bar-num {
+  color: var(--tomato-ink);
+}
+
+.future .prose {
+  color: rgb(69 18 36 / 86%);
+}
+
+.future-quote {
+  margin-top: clamp(1.4rem, 3vw, 2.2rem);
+  padding-left: 1.2rem;
+  border-left: 3px solid var(--tomato);
+}
+
+.future-quote p {
+  margin-bottom: 0.45rem;
+  color: var(--wine);
+  font-family: var(--display);
+  font-size: clamp(1.25rem, 1.8vw, 1.6rem);
+  font-style: italic;
+  font-weight: 450;
+  line-height: 1.25;
+  letter-spacing: -0.015em;
+}
+
+.future-quote cite {
+  color: var(--tomato-ink);
+  font-family: var(--sans);
+  font-size: 0.68rem;
+  font-style: normal;
+  font-weight: 650;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+}
+
+.future-gallery {
+  position: relative;
+  z-index: 1;
+  padding: 1.5rem 0 2rem 1.5rem;
+}
+
+.future-block {
+  position: absolute;
+  top: 12%;
+  right: -6%;
+  z-index: 0;
+  width: 88%;
+  height: 78%;
+  background: var(--night);
+}
+
+.future-ring {
+  position: absolute;
+  bottom: 1rem;
+  left: 0;
+  z-index: 1;
+  width: 38%;
+  aspect-ratio: 1;
+  border: 2px solid var(--tomato);
+  border-radius: 50%;
+}
+
+.future-photo {
+  z-index: 2;
+  width: 92%;
+  transform: rotate(1.6deg);
+}
+
+.future-photo .cut-frame {
+  aspect-ratio: 5 / 4;
+  border: 8px solid var(--paper-soft);
+  box-shadow: 14px 14px 0 var(--tomato);
+}
+
+.future-photo img {
+  object-position: 50% 35%;
+}
+
+.future-sticker {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  z-index: 4;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: clamp(122px, 11vw, 158px);
+  aspect-ratio: 1;
+  padding: 0.9rem;
+  border: 2px solid var(--paper-soft);
+  border-radius: 50%;
+  background: var(--ochre);
+  box-shadow: 0 14px 26px rgb(44 10 22 / 22%);
+  color: var(--wine-deep);
+  font-family: var(--display);
+  font-size: clamp(0.95rem, 1.15vw, 1.12rem);
+  font-weight: 550;
+  line-height: 1.05;
+  text-align: center;
+  transform: rotate(7deg);
+}
+
+.future-sticker em {
+  margin-bottom: 0.12rem;
+  font-size: 0.8em;
+  font-weight: 400;
+  opacity: 0.78;
+}
+
+@media (min-width: 861px) {
+  .future-photo .photo-tag {
+    max-width: calc(100% - 130px);
+  }
+}
+
+.future-ghost {
+  top: 3%;
+  right: -3%;
+  color: rgb(69 18 36 / 8%);
+  -webkit-text-stroke: 0;
+}
+
+.future-marquee {
+  position: relative;
+  z-index: 2;
+  background: var(--night);
+}
+
+.future-marquee .asterisk {
+  color: var(--ochre);
+}

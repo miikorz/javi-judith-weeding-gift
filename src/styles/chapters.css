@@ -1,0 +1,430 @@
+/* ==========================================================================
+   Chapters 02–04 · Javi, Judit y Thor
+   ========================================================================== */
+
+/* ---------- 02 · Javi ---------- */
+
+.javi {
+  background-color: var(--night);
+  background-image: radial-gradient(ellipse at 78% 28%, rgb(34 62 112 / 75%), transparent 58%);
+  color: var(--paper);
+}
+
+.javi-grid {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: minmax(0, 0.94fr) minmax(0, 1.06fr);
+  align-items: center;
+  gap: clamp(2rem, 5.5vw, 6rem);
+}
+
+.javi-copy {
+  position: relative;
+  z-index: 2;
+  max-width: 34rem;
+}
+
+.javi-title {
+  margin-left: -0.04em;
+  color: var(--paper);
+}
+
+.javi-title::after {
+  content: '.';
+  color: var(--coral);
+}
+
+.javi-lead {
+  color: var(--peach);
+}
+
+.javi .prose {
+  color: rgb(244 237 223 / 82%);
+}
+
+.javi-ghost {
+  top: 1%;
+  right: -5%;
+  color: rgb(244 237 223 / 14%);
+  -webkit-text-stroke: 0;
+}
+
+.javi .chapter-bar-num {
+  color: var(--coral);
+}
+
+.javi .interest-list {
+  border-top-color: rgb(244 237 223 / 22%);
+}
+
+.javi .interest-list li {
+  border-bottom-color: rgb(244 237 223 / 16%);
+}
+
+.javi .interest-list span {
+  color: var(--coral);
+}
+
+.javi-gallery {
+  position: relative;
+  z-index: 1;
+  padding: 1.2rem 0 1rem 1.5rem;
+}
+
+.blueprint-grid {
+  position: absolute;
+  top: -8%;
+  right: -8%;
+  z-index: -1;
+  width: 105%;
+  height: 94%;
+  background-image: linear-gradient(rgb(244 237 223 / 7%) 1px, transparent 1px),
+    linear-gradient(90deg, rgb(244 237 223 / 7%) 1px, transparent 1px);
+  background-size: 46px 46px;
+  mask-image: radial-gradient(closest-side, #000 35%, transparent 100%);
+  -webkit-mask-image: radial-gradient(closest-side, #000 35%, transparent 100%);
+  pointer-events: none;
+}
+
+.javi-star {
+  position: absolute;
+  top: -1.4rem;
+  left: 26%;
+  z-index: 4;
+  width: clamp(64px, 6.4vw, 96px);
+  height: auto;
+  color: var(--tomato);
+}
+
+.javi-photo-main {
+  width: 88%;
+  margin-left: auto;
+  transform: rotate(-2deg);
+}
+
+.javi-photo-main .cut-frame {
+  aspect-ratio: 5 / 4;
+  border: 8px solid var(--paper);
+  box-shadow: 14px 14px 0 var(--tomato);
+}
+
+.javi-photo-main .photo-tag {
+  display: flex;
+  width: fit-content;
+  margin-left: auto;
+}
+
+.javi-photo-main img {
+  object-position: 50% 42%;
+}
+
+.javi-photo-small {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  z-index: 3;
+  width: 38%;
+  transform: rotate(3.2deg);
+}
+
+.javi-photo-small .cut-frame {
+  aspect-ratio: 3 / 4;
+  border: 7px solid var(--paper);
+  box-shadow: 0 20px 40px rgb(4 10 24 / 45%);
+}
+
+.javi-photo-small img {
+  object-position: 50% 45%;
+}
+
+.javi-photo-small .photo-tag {
+  padding: 0.34rem 0.52rem 0.3rem;
+  font-size: 0.6rem;
+}
+
+/* ---------- 03 · Judit ---------- */
+
+.judit {
+  background-color: var(--paper);
+  background-image: var(--grain);
+  color: var(--wine);
+}
+
+.judit-grid {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: minmax(0, 1.04fr) minmax(0, 0.96fr);
+  align-items: center;
+  gap: clamp(2.5rem, 6vw, 7rem);
+}
+
+.judit-gallery {
+  position: relative;
+  padding: 2rem 1rem 3.2rem 1.8rem;
+}
+
+.judit-sun {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 0;
+  width: 64%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: var(--tomato);
+}
+
+.judit-flower {
+  position: absolute;
+  top: -0.4rem;
+  right: 2%;
+  z-index: 4;
+  width: clamp(66px, 6.6vw, 98px);
+  height: auto;
+  color: var(--night);
+}
+
+.judit-photo-main {
+  position: relative;
+  z-index: 2;
+  width: 82%;
+  margin-left: auto;
+  transform: rotate(-1.8deg);
+}
+
+.judit-photo-main .cut-frame {
+  aspect-ratio: 4 / 5;
+  border: 8px solid var(--paper-soft);
+  box-shadow: 16px 16px 0 var(--night);
+}
+
+.judit-photo-main .photo-tag {
+  display: flex;
+  width: fit-content;
+  margin-left: auto;
+}
+
+.judit-photo-main img {
+  object-position: 50% 28%;
+}
+
+.judit-photo-small {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  z-index: 3;
+  width: 44%;
+  transform: rotate(3deg);
+}
+
+.judit-photo-small .cut-frame {
+  aspect-ratio: 1 / 1;
+  border: 7px solid var(--wine);
+  box-shadow: 0 18px 34px rgb(44 10 22 / 24%);
+}
+
+.judit-photo-small img {
+  object-position: 50% 42%;
+}
+
+.judit-photo-small .photo-tag {
+  padding: 0.34rem 0.52rem 0.3rem;
+  font-size: 0.6rem;
+}
+
+.judit-copy {
+  position: relative;
+  z-index: 2;
+  max-width: 34rem;
+}
+
+.judit-title {
+  color: var(--wine);
+}
+
+.judit-title::after {
+  content: '.';
+  color: var(--tomato);
+}
+
+.judit-lead {
+  color: var(--tomato-ink);
+}
+
+.judit .chapter-bar-num {
+  color: var(--tomato-ink);
+}
+
+.judit .prose {
+  color: rgb(69 18 36 / 86%);
+}
+
+.judit .interest-list {
+  border-top-color: rgb(69 18 36 / 22%);
+}
+
+.judit .interest-list li {
+  border-bottom-color: rgb(69 18 36 / 16%);
+}
+
+.judit .interest-list span {
+  color: var(--tomato-ink);
+}
+
+.judit-ghost {
+  bottom: -4%;
+  left: -3%;
+  color: rgb(69 18 36 / 10%);
+  -webkit-text-stroke: 0;
+}
+
+/* ---------- 04 · Thor ---------- */
+
+.thor {
+  padding-block: clamp(4.2rem, 5.6vw, 5.4rem);
+  background-color: var(--wine);
+  background-image: radial-gradient(ellipse at 22% 12%, rgb(118 31 56 / 72%), transparent 55%);
+  color: var(--paper);
+}
+
+.thor > .container {
+  position: relative;
+  z-index: 1;
+}
+
+.thor-head {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 0.86fr);
+  align-items: end;
+  gap: clamp(2rem, 5vw, 6rem);
+  max-width: 1240px;
+  margin: 0 auto clamp(1.5rem, 2.5vw, 2.2rem);
+}
+
+.thor-title-wrap {
+  position: relative;
+}
+
+.thor-title {
+  margin-left: -0.05em;
+  color: var(--paper);
+  font-size: clamp(5rem, 11.5vw, 11rem);
+  font-weight: 500;
+}
+
+.thor-title::after {
+  content: '.';
+  color: var(--ochre);
+}
+
+.thor-stamp {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 1.1rem;
+  margin-left: 0.3rem;
+  padding: 0.42rem 0.8rem;
+  border: 1px solid rgb(226 173 95 / 60%);
+  border-radius: 999px;
+  color: var(--ochre);
+  font-size: 0.66rem;
+  font-weight: 650;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  transform: rotate(-2deg);
+}
+
+.thor-stamp .asterisk {
+  width: 12px;
+  height: 12px;
+  color: var(--tomato-light);
+}
+
+.thor-copy {
+  padding-bottom: 0.9rem;
+}
+
+.thor-copy .lead {
+  margin-top: 0;
+  color: var(--ochre);
+}
+
+.thor-copy .prose {
+  color: rgb(244 237 223 / 84%);
+}
+
+.thor .chapter-bar-num {
+  color: var(--ochre);
+}
+
+.thor .prose p {
+  max-width: 42ch;
+}
+
+.thor-ghost {
+  top: 1%;
+  left: 30%;
+  color: rgb(244 237 223 / 5%);
+  -webkit-text-stroke: 1.5px rgb(244 237 223 / 11%);
+}
+
+.thor-gallery {
+  display: grid;
+  grid-template-columns: 1.02fr 0.84fr 0.92fr;
+  align-items: start;
+  gap: clamp(1rem, 2.2vw, 2rem);
+  max-width: 1200px;
+  margin-inline: auto;
+}
+
+.thor-photo .cut-frame {
+  aspect-ratio: 1 / 1;
+  border: 7px solid var(--paper);
+  background: var(--wine-deep);
+  box-shadow: 0 24px 50px rgb(15 4 9 / 35%);
+}
+
+.thor-photo-a {
+  transform: rotate(-2.4deg);
+}
+
+.thor-photo-a img {
+  object-position: 50% 42%;
+}
+
+.thor-photo-b {
+  margin-top: clamp(2rem, 6vw, 5rem);
+  transform: rotate(2.2deg);
+}
+
+.thor-photo-b .cut-frame {
+  aspect-ratio: 4 / 3;
+  border-color: var(--ochre);
+}
+
+.thor-photo-b img {
+  object-position: 50% 45%;
+}
+
+.thor-photo-b .photo-tag {
+  background: var(--ochre);
+}
+
+.thor-photo-b .photo-tag span {
+  color: var(--wine-deep);
+}
+
+.thor-photo-c {
+  margin-top: clamp(1rem, 2.5vw, 2.2rem);
+  transform: rotate(-1.4deg);
+}
+
+.thor-photo-c .cut-frame {
+  aspect-ratio: 1 / 1;
+}
+
+.thor-photo-c img {
+  object-position: 48% 40%;
+}
